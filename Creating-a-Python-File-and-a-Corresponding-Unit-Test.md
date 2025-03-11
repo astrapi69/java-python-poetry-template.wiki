@@ -80,7 +80,19 @@ Once installed, activate the virtual environment:
 poetry shell
 ```
 
-Then, run the tests using **pytest**:
+### Ensure pytest is Installed
+If you encounter an error saying `Command not found: pytest`, install **pytest** as a development dependency:
+```sh
+poetry add --dev pytest
+```
+
+Verify the installation with:
+```sh
+poetry run pytest --version
+```
+
+### Running the Tests
+Now, you can run the tests:
 ```sh
 poetry run pytest src/test/python/
 ```
