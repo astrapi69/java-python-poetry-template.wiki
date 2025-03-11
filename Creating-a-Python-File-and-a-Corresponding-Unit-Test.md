@@ -70,7 +70,12 @@ This guide will walk you through creating a new Python file in the project and w
 
 ## 3. Running the Unit Tests
 
-Make sure your virtual environment is active:
+Since **Poetry 2.0.0**, the `poetry shell` command is not installed by default. To enable it, install the **Poetry shell plugin**:
+```sh
+poetry self add poetry-plugin-shell
+```
+
+Once installed, activate the virtual environment:
 ```sh
 poetry shell
 ```
