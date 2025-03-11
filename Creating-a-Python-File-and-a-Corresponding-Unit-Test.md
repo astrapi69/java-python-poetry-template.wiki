@@ -91,6 +91,14 @@ Verify the installation with:
 poetry run pytest --version
 ```
 
+### Configure pytest to Recognize the Python Path
+To ensure `pytest` correctly finds the `mypackage` module, create a `pytest.ini` file in the root of your repository with the following content:
+```ini
+[pytest]
+pythonpath = src/main/python
+```
+This tells `pytest` to look for Python modules inside the `src/main/python` directory.
+
 ### Running the Tests
 Now, you can run the tests:
 ```sh
