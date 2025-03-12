@@ -105,7 +105,20 @@ Now, you can run the tests:
 poetry run pytest src/test/python/
 ```
 
-If all tests pass, you should see output indicating successful test execution.
+## 4. Verify Installed Dependencies
+Check if all test dependencies are installed correctly:
+```sh
+poetry show --tree
+```
+
+## 5. Run Tests With Coverage
+Now, you can run tests with coverage:
+```sh
+poetry run pytest --cov=src/main/python/ --cov-report=html
+```
+This will:
+- Run all tests inside `src/test/python/`
+- Generate a test coverage report in `htmlcov/` (open `htmlcov/index.html` in your browser)
 
 ---
 You have now successfully created a Python module with a corresponding unit test! 🚀
